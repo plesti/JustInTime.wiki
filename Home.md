@@ -1,10 +1,10 @@
-#Welcome to the JustInTime wiki!
+# Welcome to the JustInTime wiki!
 ## The Build: - Using the Gradle Wapper
 
 ## CI: - Travis
 
 ## Static Analisys: - Sonarqube
-###Setup:
+### Setup:
 Pre requirement: A Java installad to the local machine.
 First download the sonarqube to the local machine from [the sonarqube webpage.](https://www.sonarqube.org/)
   Follow the installing instructions, then run: ./sonar.sh console (Linux / Mac) **or** StartSonar.bat (Win).
