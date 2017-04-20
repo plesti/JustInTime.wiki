@@ -17,3 +17,14 @@ _(You can find these instructions on the sonarqube website but it's not clear.)_
 +  Now we should see our project under the [localhost.](http://localhost:9000/)  
   
 ## Usage:
+After we see our project on the [localhost](http://localhost:9000/) we can see its status.  
++ Bugs:  
+  The code probably doing something wrong, not that what we wanted.  
++ Vulnerablitys:  
+  Insecurities in the code.  
++ Code smells:  
+  It is a kind of suggestested refactoring.  
+  
+We can detect and eliminate this things. If we did it right, after a rebuild, some of them should  
+disappear.
+
