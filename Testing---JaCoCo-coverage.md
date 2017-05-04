@@ -10,9 +10,10 @@ In this project we will use only jacocoTestReport.
 
 ## Usage:
 To run the coverage report on every test we need to import the plugin to the subproject in the Main `build.gradle`.
-    `subprojects {
-        apply plugin: 'jacoco'
-        ...
-    }`
+
+`subprojects {
+    apply plugin: 'jacoco'
+    ...
+}`
 
 After running `gradle sonarqube` we will immediately see coverage results.
