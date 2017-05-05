@@ -18,4 +18,7 @@ subprojects {
 }
 ```
 
-After running `gradle sonarqube` we will immediately see coverage results.
+Now when a `gradle test` is executed the reports will be generated in every project as `build/jacoco/test.exec`. 
+
+Also when running `gradle sonarqube` (it runs test first automatically) these results we will immediately visible at coverage results.
+
